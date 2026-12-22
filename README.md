@@ -1,5 +1,7 @@
 # tugas_pert_11
 
+Raden Mochammad R.F / 241080200066 / 5B1
+
 Aplikasi Android sederhana untuk pengelolaan produk, pelanggan, dan pesanan/pre-order berbasis **Kotlin**, **Jetpack Compose**, dan **SQLite (`SQLiteOpenHelper`)** dengan **4 tabel berelasi**.
 
 ## Fitur Utama
